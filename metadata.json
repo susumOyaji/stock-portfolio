@@ -1,0 +1,6 @@
+{
+  "name": "Stock Portfolio",
+  "description": "保有銘柄・主要市場指数・評価損益を一元管理し、JSON-LDおよびMetaタグから価格情報を抽出できる株式ポートフォリオダッシュボード。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
