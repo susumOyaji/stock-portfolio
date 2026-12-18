@@ -459,7 +459,7 @@ export function HoldingsTable({
                               isRefreshing ? 'opacity-60' : 'opacity-100'
                             }`}
                           >
-                            <span className="block text-[14px] font-semibold text-[#F3F5F8]">
+                            <span className="block text-[14px] font-semibold text-[#FACC15]">
                               {displayPrice}
                             </span>
                             <span className="block text-[11px] text-[#838D9F]">
@@ -773,7 +773,7 @@ export function HoldingsTable({
                       </span>
                       <span>
                         現在{' '}
-                        <strong className="font-semibold text-[#F3F5F8]">
+                        <strong className="font-semibold text-[#FACC15]">
                           {formatCurrency(holding.currentPrice, holding.currency, {
                             exactJpy: true,
                           })}

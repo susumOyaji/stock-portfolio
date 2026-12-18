@@ -299,7 +299,7 @@ export function ScraperView({
               </div>
               <div>
                 <span className="block text-[11px] text-[#838D9F]">現在価格</span>
-                <span className="mt-0.5 block font-mono font-semibold text-[#F3F5F8] tabular-nums">
+                <span className="mt-0.5 block font-mono font-semibold text-[#FACC15] tabular-nums">
                   {result.price !== undefined
                     ? formatCurrency(result.price, result.currency ?? 'JPY', { exactJpy: true })
                     : '—'}
